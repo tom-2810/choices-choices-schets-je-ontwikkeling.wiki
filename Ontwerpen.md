@@ -22,6 +22,6 @@ Zwart en grijs
 Titel opvallend groot en dikgedrukt
 Onderwerpen duidelijk maar kleiner en dikgedrukt
 
-![20231103_102701](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/db123df9-5c41-4a79-a450-91e7cf98dd92)
+![20231103_112411](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/1b00825b-9b0a-495b-845e-d93ad4e0d15c)
 
 ![20231103_102818](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/0f3d3d1d-a6a8-43f1-939a-5035143eb5cd)
