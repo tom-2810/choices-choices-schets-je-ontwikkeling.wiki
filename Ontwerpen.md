@@ -26,7 +26,13 @@ Onderwerpen duidelijk maar kleiner en dikgedrukt
 
 Aan de hand van mijn portflow feedback heb ik een spinnenweb ingekleurd. Vervolgens heb ik mijn capaciteiten en beperkingen gebaseerd op dit spinnenweb, hier ben ik me nu meer van bewust.
 
+## versie 1
+
 ![20231103_112411](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/1b00825b-9b0a-495b-845e-d93ad4e0d15c)
+
+## versie 2
+
+![20231105_210630](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/c5f8c89f-ec8b-4241-b2c5-d2d1aeca6d32)
 
 ![20231103_121708](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/59fcf9a2-000f-4d0a-aaa1-0832e247949e)
 
