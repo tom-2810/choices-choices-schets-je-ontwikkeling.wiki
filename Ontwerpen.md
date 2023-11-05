@@ -34,8 +34,14 @@ Aan de hand van mijn portflow feedback heb ik een spinnenweb ingekleurd. Vervolg
 
 ![20231105_210630](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/c5f8c89f-ec8b-4241-b2c5-d2d1aeca6d32)
 
+# Timeline
+
 ![20231103_121708](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/59fcf9a2-000f-4d0a-aaa1-0832e247949e)
 
+# Toekomst
+
 ![20231103_120103 (1)](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/1c33275d-1de0-4ba2-98bd-08c390fb75b3)
+
+# Metafoor
 
 ![20231103_102818](https://github.com/tom-2810/choices-choices-schets-je-ontwikkeling/assets/112861614/0f3d3d1d-a6a8-43f1-939a-5035143eb5cd)
